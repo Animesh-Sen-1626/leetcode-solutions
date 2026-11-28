@@ -1,6 +1,6 @@
 // 2. Add Two Numbers [Medium]
 // https://leetcode.com/problems/add-two-numbers/
-// Language: C++ | Runtime: 0 ms | Memory: 77.2 MB
+// Language: C++ | Runtime: 5 ms | Memory: 77 MB
 
 class Solution {
 public:
